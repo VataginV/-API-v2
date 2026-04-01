@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="6592ac21-cad1-433b-aa44-3f01d2074657">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.жс_ВариантыОплатыДолговПриПоступленииДС" category="Ref">
+				<xr:TypeId>88eb41cd-02c1-48b2-98f2-474f2a575355</xr:TypeId>
+				<xr:ValueId>e1bb361f-a9eb-4c62-84e6-059ee026dc46</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.жс_ВариантыОплатыДолговПриПоступленииДС" category="Manager">
+				<xr:TypeId>993eefb1-5487-4632-a15f-fccfb4a44627</xr:TypeId>
+				<xr:ValueId>58f7ef8b-af7f-4f1a-8ae5-33d0b83ba45f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.жс_ВариантыОплатыДолговПриПоступленииДС" category="List">
+				<xr:TypeId>11b3d085-e55c-4024-933a-b4c96d9e3193</xr:TypeId>
+				<xr:ValueId>cad7d78f-92d7-4bbd-9d7f-b51a3f385614</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>жс_ВариантыОплатыДолговПриПоступленииДС</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>d83610b9-cd5f-457b-ab38-7cabdeee59e9</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="001bdc36-2ed8-455f-917e-4e02b539b3f8">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Аванс</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d16eeb38-7b38-41a2-8414-fa7b48416d4b</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d44ca53b-f0c6-4f51-b2dc-e9885dba3aff">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПоДокументуОУ</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>14c5126e-4752-4f42-8470-43c0c6459412</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

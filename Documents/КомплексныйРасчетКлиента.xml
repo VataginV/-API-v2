@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="8cec35d3-536c-42a7-9c6a-f50d6bcf76d4">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.КомплексныйРасчетКлиента" category="Object">
+				<xr:TypeId>4b6d8909-f856-4bf1-9d48-d0cf5f2ece1d</xr:TypeId>
+				<xr:ValueId>e34da1a5-4d91-4cf2-be17-c493304fed85</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.КомплексныйРасчетКлиента" category="Ref">
+				<xr:TypeId>ffa23bc8-bf1b-40c6-9168-ad608b7438f3</xr:TypeId>
+				<xr:ValueId>1e57d568-5e2b-476f-a000-7f60659eb5eb</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.КомплексныйРасчетКлиента" category="Selection">
+				<xr:TypeId>42e325a8-8394-476e-8615-86fe2a7ca899</xr:TypeId>
+				<xr:ValueId>61fad408-719f-4017-81ad-c4d2c6a0f757</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.КомплексныйРасчетКлиента" category="List">
+				<xr:TypeId>e7eb3723-9f63-4406-9c1a-f496d1b7e7a1</xr:TypeId>
+				<xr:ValueId>097591f2-be58-4013-8d83-9f835941b9f7</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.КомплексныйРасчетКлиента" category="Manager">
+				<xr:TypeId>658902f7-18d5-4c86-b46b-cc4a21e3dd8b</xr:TypeId>
+				<xr:ValueId>c1d93b85-e217-4efe-8dd8-3889daca558d</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>КомплексныйРасчетКлиента</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>1138d2c4-f5f3-405b-8d73-1efc827eae9d</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects/>
+	</Document>
+</MetaDataObject>

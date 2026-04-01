@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="9b874acc-62c9-422a-b354-a5d3dcc50c20">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.РежимДлительностиЗаявки" category="Ref">
+				<xr:TypeId>4171faa9-77fa-422d-a468-db63d2d0b988</xr:TypeId>
+				<xr:ValueId>2dc406c3-7407-4ecf-8765-33e630018efd</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.РежимДлительностиЗаявки" category="Manager">
+				<xr:TypeId>ed9c256f-b376-4803-b223-d8350e0c2db8</xr:TypeId>
+				<xr:ValueId>f512ff6d-2ced-4603-a884-2fb00eed8c35</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.РежимДлительностиЗаявки" category="List">
+				<xr:TypeId>837ffd87-0f00-40ab-9aa3-36ca1cbc8827</xr:TypeId>
+				<xr:ValueId>8d5987f5-253b-4367-a7b3-111c003f779a</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>РежимДлительностиЗаявки</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>7374fe63-2f72-431b-8cb6-28f75fc8562c</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="fb60b661-8fc0-4e98-a3f0-f51325f7589f">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПоНормам</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>05f70280-dda5-4673-930d-ce996a3ef44e</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="fa5fef1a-f666-4283-9efa-ce9a6815f67c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Фиксированная</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>b1b22798-043a-4e8d-943e-4035d5344629</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>
